@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.imageguard-env/
+.venv/
+.env
+.env.*
+PC_Compatibility.json
+imageguard-result*.json
+models/*.pth
+*.parquet
+*.safetensors
+*.zip
+cache/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,15 @@
+ImageGuard 4
+The release is a modification of the Thermostatic low-quality detector. The classifier head was adapted and temperature-scaled for this project. The original training data is not distributed in this archive.
+
+Thermostatic, 2026. Community Forensics low-quality detector, August 2026.
+https://huggingface.co/Thermostatic/community-forensics-low-quality-detector-2026-08
+Revision 6fca3e7f4365363ee5c0fdb1a17d73917d54413d
+Parent https://huggingface.co/Thermostatic/community-forensics-frontier-detector-2026-08
+See LICENSE-Thermostatic.txt
+
+Jeongsoo Park et al., Community Forensics, CVPR 2025.
+https://huggingface.co/OwensLab/commfor-model-384
+https://github.com/JeongsooP/Community-Forensics
+See LICENSE.txt
+
+Research datasets have their own terms. See README.md for sources.

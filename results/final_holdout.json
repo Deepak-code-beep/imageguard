@@ -1,0 +1,69 @@
+{
+  "checkpoint_sha256": "168c4ed1d0b8004102150096acceec4f4fc1c10df2ebc5478346e61388ae54f9",
+  "core": {
+    "n": 400,
+    "correct": 374,
+    "accuracy": 0.935,
+    "balanced_accuracy": 0.935,
+    "real_recall": 0.94,
+    "ai_recall": 0.93,
+    "confusion": [
+      [
+        188,
+        12
+      ],
+      [
+        14,
+        186
+      ]
+    ],
+    "roc_auc": 0.982425,
+    "decided": 356,
+    "decided_correct": 345,
+    "decided_accuracy": 0.9691011235955056
+  },
+  "reddit": {
+    "n": 400,
+    "correct": 340,
+    "accuracy": 0.85,
+    "balanced_accuracy": 0.85,
+    "real_recall": 0.84,
+    "ai_recall": 0.86,
+    "confusion": [
+      [
+        168,
+        32
+      ],
+      [
+        28,
+        172
+      ]
+    ],
+    "roc_auc": 0.918875,
+    "decided": 316,
+    "decided_correct": 289,
+    "decided_accuracy": 0.9145569620253164
+  },
+  "all": {
+    "n": 800,
+    "correct": 714,
+    "accuracy": 0.8925,
+    "balanced_accuracy": 0.8925000000000001,
+    "real_recall": 0.89,
+    "ai_recall": 0.895,
+    "confusion": [
+      [
+        356,
+        44
+      ],
+      [
+        42,
+        358
+      ]
+    ],
+    "roc_auc": 0.9556375,
+    "decided": 672,
+    "decided_correct": 634,
+    "decided_accuracy": 0.9434523809523809
+  }
+}

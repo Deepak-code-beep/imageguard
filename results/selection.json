@@ -1,0 +1,50 @@
+[
+  {
+    "regularization": 2.0,
+    "update_fraction": 1.0,
+    "slope": 0.802432730835262,
+    "offset": 0.0,
+    "weighted_validation_logloss": 0.1706524933995081,
+    "validation_accuracy": 0.9507299270072993
+  },
+  {
+    "regularization": 0.2,
+    "update_fraction": 1.0,
+    "slope": 0.7966672295483309,
+    "offset": 0.0,
+    "weighted_validation_logloss": 0.1690372568427603,
+    "validation_accuracy": 0.948905109489051
+  },
+  {
+    "regularization": 0.05,
+    "update_fraction": 0.8392925440273291,
+    "slope": 0.8034110603410911,
+    "offset": 0.0,
+    "weighted_validation_logloss": 0.16813451509942623,
+    "validation_accuracy": 0.948905109489051
+  },
+  {
+    "regularization": 0.01,
+    "update_fraction": 0.6711570434434608,
+    "slope": 0.8323947103046146,
+    "offset": 0.0,
+    "weighted_validation_logloss": 0.16510823817114825,
+    "validation_accuracy": 0.9507299270072993
+  },
+  {
+    "regularization": 0.002,
+    "update_fraction": 0.3445984058455876,
+    "slope": 0.8633829514118043,
+    "offset": 0.0,
+    "weighted_validation_logloss": 0.16335655044590736,
+    "validation_accuracy": 0.9525547445255474
+  },
+  {
+    "regularization": 0.0004,
+    "update_fraction": 0.22972584299794999,
+    "slope": 0.8671427936196135,
+    "offset": 0.0,
+    "weighted_validation_logloss": 0.16206533180746277,
+    "validation_accuracy": 0.9543795620437956
+  }
+]
